@@ -371,15 +371,15 @@
     "@eslint/core" "^1.2.1"
     levn "^0.4.1"
 
-"@fontsource/fraunces@^5.3.0":
-  version "5.3.0"
-  resolved "https://registry.yarnpkg.com/@fontsource/fraunces/-/fraunces-5.3.0.tgz#8ef93c70ddbf0fed0e801d7927d324229c646e80"
-  integrity sha512-LEHTOBiZufQzAvnAe2rZ8ZknbDS28Q9kzwb0L+gZJEmjLGr8hhZ/5NuHXwDuHBWhVXYoiGGXmrb0H6Ko/RrHTg==
+"@fontsource/fraunces@^5.3.1":
+  version "5.3.1"
+  resolved "https://registry.yarnpkg.com/@fontsource/fraunces/-/fraunces-5.3.1.tgz#118ea6f284db4fe0e5e65378d72cf6a66fb67c37"
+  integrity sha512-xQ5RjYmlAIBKInSZ2uRbpwxXOm6kXRSe9BsMqu7z5Tx8nIzJjPH7MmRsVUTuWODhGpDnTKjcI0TP1Y/hRCJkUg==
 
-"@fontsource/inter@^5.3.0":
-  version "5.3.0"
-  resolved "https://registry.yarnpkg.com/@fontsource/inter/-/inter-5.3.0.tgz#866278dc2357659f8be1755c8b67f29d3697b440"
-  integrity sha512-RofMylZmjlJEfELXeNHFWBRcSs75rGU/6bV2S2jfnvv/3rPXPGe0LgUJTklcHZ9lM4OZmAVFhcJPnACfb91A3g==
+"@fontsource/inter@^5.3.1":
+  version "5.3.1"
+  resolved "https://registry.yarnpkg.com/@fontsource/inter/-/inter-5.3.1.tgz#63e4e427c596834bd4943e78a96b78d573d688ad"
+  integrity sha512-RaUCOltVCcHt10SO6RK5+93r+TfQkvgqZNetztdxEfEwb/+nLNGrDryDKg3giaDv5w5b9jL3WGFh4PIBUHhRHw==
 
 "@humanfs/core@^0.19.2":
   version "0.19.2"
@@ -568,39 +568,39 @@
   resolved "https://registry.yarnpkg.com/@rolldown/pluginutils/-/pluginutils-1.1.2.tgz#938f93995261db0ba95104e81a6e3524b6eb5697"
   integrity sha512-9r1cDtD0TxNBF9lVoW3Xj29xy+K+6581w4SN++wpqCDp+PG7i6hL1iU6H3pxy0ULkApALahn4s8uvN/AsKAIWA==
 
-"@tanstack/query-async-storage-persister@^5.107.1":
-  version "5.107.1"
-  resolved "https://registry.yarnpkg.com/@tanstack/query-async-storage-persister/-/query-async-storage-persister-5.107.1.tgz#3bc9b3f097bfb8bfb4f8e3644cb43e24265911f3"
-  integrity sha512-yBUPWoe3mclko1NcjIXXeXyoO3oLwzgQaCppxK5KS73gTDA+bJtRJ1hIRHc5tKwMdD0ZDi9TzWqOCWnLsbrNDQ==
+"@tanstack/query-async-storage-persister@^5.108.6":
+  version "5.108.6"
+  resolved "https://registry.yarnpkg.com/@tanstack/query-async-storage-persister/-/query-async-storage-persister-5.108.6.tgz#d982fb784e5d75400608fab4a252ba8f9c4c02b4"
+  integrity sha512-PVnHv3LqH+RMjg/IagKJ+iGnNuYJnbAQkk4vOEsaG1TjKpEYQiJs3PSGNL0DIc46o40ssXnZlr4Uh9A0Ke3+2w==
   dependencies:
-    "@tanstack/query-core" "5.107.1"
-    "@tanstack/query-persist-client-core" "5.107.1"
+    "@tanstack/query-core" "5.108.6"
+    "@tanstack/query-persist-client-core" "5.108.6"
 
-"@tanstack/query-core@5.107.1":
-  version "5.107.1"
-  resolved "https://registry.yarnpkg.com/@tanstack/query-core/-/query-core-5.107.1.tgz#cd1f9952b4d623e66349931df631b287d9c4a3fe"
-  integrity sha512-PSyAik11oQBEVOiVy5hjZWHmoUqOXqK1WYy4v55mcxozEfKaQgpUMsgnXhWjuESzSht8JfzqMS1m6M/9CpNgvg==
+"@tanstack/query-core@5.108.6":
+  version "5.108.6"
+  resolved "https://registry.yarnpkg.com/@tanstack/query-core/-/query-core-5.108.6.tgz#69c91eb2eafc6def4a250e3a36fe2e0caff488c0"
+  integrity sha512-HvF8gQzWHTd3rSQcY/0wa11qeeCXSd5AOiqzJGiE6tSnA81Y61/aEgt9j94FcBPscMNof+ViDnWPBCOOrxW2fw==
 
-"@tanstack/query-persist-client-core@5.107.1":
-  version "5.107.1"
-  resolved "https://registry.yarnpkg.com/@tanstack/query-persist-client-core/-/query-persist-client-core-5.107.1.tgz#fca225ccbd70d2f8e1ecd316864dc87ed8eba199"
-  integrity sha512-/qDxEcKh44xViKKFlf8MUoeITritIn58XcT3YkCOQ0Ovj4Wa2EgZtqvHSlw+tnQQGhtq9+gLVZSeUtSfkIL9Kg==
+"@tanstack/query-persist-client-core@5.108.6":
+  version "5.108.6"
+  resolved "https://registry.yarnpkg.com/@tanstack/query-persist-client-core/-/query-persist-client-core-5.108.6.tgz#ccc6113a759ce2294f1fcc2142ff632fdd950802"
+  integrity sha512-/HRznn8iZ/l+s02yMoW7cWDVDtyRE5B5NUgmB0yyAG5xduULnF7qWTu5A7Fur3KAZOKbJhm6RZhQqShPnDH3+A==
   dependencies:
-    "@tanstack/query-core" "5.107.1"
+    "@tanstack/query-core" "5.108.6"
 
-"@tanstack/react-query-persist-client@^5.107.1":
-  version "5.107.1"
-  resolved "https://registry.yarnpkg.com/@tanstack/react-query-persist-client/-/react-query-persist-client-5.107.1.tgz#f4e85f002142bc337ba5f826d2d4508b11b7f2e5"
-  integrity sha512-kZMaDZ9PU4FXi/3Ci25OC2Dj7gEh5XWMmxw0aiXe8KqFmZ5gHOOWZn/vl8U8k0I+1uWARzjBZDzu2jRHjk1+SQ==
+"@tanstack/react-query-persist-client@^5.108.6":
+  version "5.108.6"
+  resolved "https://registry.yarnpkg.com/@tanstack/react-query-persist-client/-/react-query-persist-client-5.108.6.tgz#ce75b6f74aa7000e554c7d1604217d5524a683d0"
+  integrity sha512-jIERUEVYPGr5uvi2NzRc8+hG0FLrBBG+iTe9YfHxnTnlXsvMi5H/T1sttf7ei+E48nFHdC1FCabbVqZvioDURQ==
   dependencies:
-    "@tanstack/query-persist-client-core" "5.107.1"
+    "@tanstack/query-persist-client-core" "5.108.6"
 
-"@tanstack/react-query@^5.107.1":
-  version "5.107.1"
-  resolved "https://registry.yarnpkg.com/@tanstack/react-query/-/react-query-5.107.1.tgz#277e4b8c4d6d0496047ef15afacbc8c091ce0532"
-  integrity sha512-udCOOLp3ZAheUrIHLCe+ZZge6nr2ZUrGMSWcCuXsjY1Bf2JeeE09oxst97PILiCY6N8xo/7bIo3Hvz13zh06FA==
+"@tanstack/react-query@^5.108.6":
+  version "5.108.6"
+  resolved "https://registry.yarnpkg.com/@tanstack/react-query/-/react-query-5.108.6.tgz#a4d19904ee49696650973ba3deabfa7f6b042346"
+  integrity sha512-kPEd8Vx2KoF80G7PhIdTJ3FHGGLtg9lUgIH4E92HlxCCIit8sa3GuKejEo4V2jezU7ebv3rmRuKMinAYXz+jPA==
   dependencies:
-    "@tanstack/query-core" "5.107.1"
+    "@tanstack/query-core" "5.108.6"
 
 "@types/chai@^5.2.2":
   version "5.2.3"
@@ -835,10 +835,10 @@
   resolved "https://registry.yarnpkg.com/@vercel/analytics/-/analytics-2.0.1.tgz#d7d7bd37af7cfbeea95db5f132ae4889f4d26407"
   integrity sha512-MTQG6V9qQrt1tsDeF+2Uoo5aPjqbVPys1xvnIftXSJYG2SrwXRHnqEvVoYID7BTruDz4lCd2Z7rM1BdkUehk2g==
 
-"@vercel/speed-insights@^2.1.0":
-  version "2.1.0"
-  resolved "https://registry.yarnpkg.com/@vercel/speed-insights/-/speed-insights-2.1.0.tgz#3b7fe1facc2ad6e25507ed4a335910811f830c08"
-  integrity sha512-tkDiIEjjmlwPpTFnOK14hBhsRLMo5yoCeK2Er3AHWlL7WTzHgFSyItps3TOW0HukErUlYlaUeHiVLCyfiE4WAA==
+"@vercel/speed-insights@^2.1.1":
+  version "2.1.1"
+  resolved "https://registry.yarnpkg.com/@vercel/speed-insights/-/speed-insights-2.1.1.tgz#6fdbcdf5b1fa1868e73caa9ec03c04fc65a47e8d"
+  integrity sha512-gaaFVQ4Rv5IfuGU5qpvN1h+A+XvezAJZOMHAziapyWqLPzq3dmS+hUNeuAJcD55zUYAfrJIMTbSh39+xElp0+Q==
 
 "@vitejs/plugin-react@^6.3.1":
   version "6.3.1"
@@ -1653,17 +1653,17 @@ react-leaflet@^5.0.0:
   dependencies:
     "@react-leaflet/core" "^3.0.0"
 
-react-router-dom@^7.18.5:
-  version "7.18.5"
-  resolved "https://registry.yarnpkg.com/react-router-dom/-/react-router-dom-7.18.5.tgz#25e19a13396de166785c1199227a64bcd6815a8d"
-  integrity sha512-9HcfDMU6JJ/fp6gJZYGwNE6RknVGS4kBjH1HkNw959mCJi70TVwdipQWv2FEol9uGpi+SZTFtVpJPtEQfayeOw==
+react-router-dom@^7.18.7:
+  version "7.18.7"
+  resolved "https://registry.yarnpkg.com/react-router-dom/-/react-router-dom-7.18.7.tgz#d3b95d5387b0563c8f602c5b63f2c0366b58fdfc"
+  integrity sha512-EBWBKV1TjvScebAIvidowN0Bfh9Bg7p54IDBRVJkFXz0wBKTBblDNLxUvCewx/GdzTiC7VWV/MOjWqsLWEMygA==
   dependencies:
-    react-router "7.18.5"
+    react-router "7.18.7"
 
-react-router@7.18.5:
-  version "7.18.5"
-  resolved "https://registry.yarnpkg.com/react-router/-/react-router-7.18.5.tgz#808611f9f8675fe4506699815168822f4d9f3ee3"
-  integrity sha512-dTgvcXDOrLPrlLHrcZAqWveiK1hMSqN+rGAJzegP8HtmNkfRxOoshGWBNX3ZJ0cZjOHkRdlUJtaIhZMLLyGyPw==
+react-router@7.18.7:
+  version "7.18.7"
+  resolved "https://registry.yarnpkg.com/react-router/-/react-router-7.18.7.tgz#cd05e26d2e1797057c79108a55dff1b4edcc81cb"
+  integrity sha512-nXl672FFobymVY/Ywbo0DnlXV/+VXOB5pOslCeuVqoegwwL7sau2yASdyGoWHvPRxAoqUBrAiFZRdli4nT7Wow==
   dependencies:
     cookie "^1.0.1"
     set-cookie-parser "^2.6.0"
